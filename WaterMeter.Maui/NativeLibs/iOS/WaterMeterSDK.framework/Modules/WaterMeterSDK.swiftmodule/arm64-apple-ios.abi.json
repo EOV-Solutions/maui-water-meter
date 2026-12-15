@@ -22244,7 +22244,7 @@
       "kind": "StringLiteral",
       "offset": 454,
       "length": 7,
-      "value": "\"1.2.0\""
+      "value": "\"2.4.0\""
     },
     {
       "filePath": "\/Users\/eov-mac\/code\/sdk\/ios\/iOS-SDK-Water-Meter\/WaterMeterSDK\/Swift\/WaterMeterSDK.swift",

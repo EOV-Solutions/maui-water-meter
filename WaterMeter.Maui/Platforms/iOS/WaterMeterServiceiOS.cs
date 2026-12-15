@@ -11,7 +11,7 @@ namespace WaterMeter.Maui.Platforms.iOS;
 /// </summary>
 public class WaterMeterServiceiOS : NSObject, IWaterMeterService, IWMCameraScannerDelegateObjC
 {
-    private const string SdkVersion = "1.2.0";
+    private const string SdkVersion = "2.4.0";
     private bool _licenseInitialized;
     private TaskCompletionSource<ScanResult>? _scanTcs;
 

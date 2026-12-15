@@ -6638,6 +6638,18 @@
         synthetic="false"
         jni-signature="()V" />
     </class>
+    <class
+      abstract="false"
+      deprecated="not deprecated"
+      jni-extends="Ljava/lang/Object;"
+      extends="java.lang.Object"
+      extends-generic-aware="java.lang.Object"
+      final="true"
+      name="OcrInputSize"
+      jni-signature="Lcom/eov/watermeter/ui/OcrInputSize;"
+      source-file-name="OcrInputSize.java"
+      static="false"
+      visibility="" />
   </package>
   <package
     name="com.eov.watermeter.util"

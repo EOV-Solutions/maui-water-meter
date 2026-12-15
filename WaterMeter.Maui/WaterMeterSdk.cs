@@ -19,7 +19,7 @@ namespace WaterMeter.Maui;
 public static class WaterMeterSdk
 {
     /// <summary>SDK Version.</summary>
-    public const string Version = "1.2.0";
+    public const string Version = "2.4.0";
 
     private static IWaterMeterService? _service;
 

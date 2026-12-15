@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyDescriptionAttribute(("Water Meter OCR scanning SDK for .NET MAUI. Provides camera-based scanning, image" +
     " recognition, license management for water meter reading using AI."))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+560755bd1af6dd3a87474598740f97a0c77d5089")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae7dd1315528e024f7a0d5e2fa954f0f55a40ec2")]
 [assembly: System.Reflection.AssemblyProductAttribute("WaterMeter.Maui")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WaterMeter.Maui")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

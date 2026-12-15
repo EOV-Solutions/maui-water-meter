@@ -20,7 +20,7 @@ namespace WaterMeter.Maui.Platforms.Android;
 public class WaterMeterServiceAndroid : IWaterMeterService
 {
     private const string Tag = "WaterMeterMAUI";
-    private const string SdkVersion = "1.2.0";
+    private const string SdkVersion = "2.4.0";
     private const int RequestCameraScan = 3001;
     private const int RequestCameraPermission = 3002;
     private const int RequestSettings = 3003;

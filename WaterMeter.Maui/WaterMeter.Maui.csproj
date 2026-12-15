@@ -9,7 +9,7 @@
 
     <!-- NuGet Package Info -->
     <PackageId>WaterMeter.Maui</PackageId>
-    <PackageVersion>1.2.0</PackageVersion>
+    <PackageVersion>2.4.0</PackageVersion>
     <Title>Water Meter SDK for .NET MAUI</Title>
     <Authors>EOV Solutions</Authors>
     <Company>EOV Solutions</Company>
